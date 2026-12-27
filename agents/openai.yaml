@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simple Research PPT"
+  short_description: "Build white research slides from a page-by-page outline"
+  default_prompt: "Use $build-simple-research-ppt to turn my page-by-page outline into a concise English PowerPoint with a white background, LaTeX source formulas, and embedded videos."
